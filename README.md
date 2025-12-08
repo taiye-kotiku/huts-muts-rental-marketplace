@@ -406,9 +406,11 @@ For issues or questions:
 
 ---
 
-**Building a marketplace MVP?** [View my portfolio](https://taiye.framer.website) for deployment guides, scalability strategies, and SaaS best practices.
+**Building a marketplace MVP?** 
+[View my portfolio](https://taiye.framer.website) for deployment guides, scalability strategies, and SaaS best practices.
 
 **Technologies Demonstrated:**
+
 ✅ Full-stack SaaS development  
 ✅ Multi-role access control  
 ✅ Real-time data synchronization  
